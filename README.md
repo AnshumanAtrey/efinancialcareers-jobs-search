@@ -100,6 +100,7 @@ Nothing is required. Type a job title and press Start, or press Start with the f
 | Seniority level (`seniority`) | intern-graduate, junior, analyst, associate, avp-senior, vp, svp-head, director, managing-director, c-suite. Each row names its level |
 | Posted in the last (`postedWithin`) | 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period such as 48 hours, by first posting |
 | Number of jobs (`maxJobs`) | How many, newest first: 100 by default, 0 for every match |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description as text and HTML, the employer's own apply link, the job reference, and the city, region and country |
 | Job type (`employmentType`) | full-time, part-time, contract, intern, temporary |
 | Remote or office (`workType`) | remote, hybrid, onsite, where eFinancialCareers states it (about 1 job in 25) |

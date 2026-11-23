@@ -36,6 +36,7 @@ Source: https://github.com/AnshumanAtrey/efinancialcareers-jobs-search
 - Seniority level (seniority): intern-graduate, junior, analyst, associate, avp-senior, vp, svp-head, director, managing-director, c-suite.
 - Posted in the last (postedWithin): 24 hours, 3 days, 7 days, 30 days (the default), any time, or your own period, by first posting.
 - Number of jobs (maxJobs): 100 by default, 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description, the employer's own apply link, the job reference, and the city, region and country.
 - Job type (employmentType): full-time, part-time, contract, intern, temporary.
 - Remote or office (workType): remote, hybrid, onsite, where the site states it (about 1 job in 25).
