@@ -1,0 +1,21 @@
+{
+  "name": "efinancialcareers-jobs-search",
+  "version": "1.0.0",
+  "description": "Search every eFinancialCareers job by title, city, sector and seniority: quant, risk, compliance and banking roles, with pay, agency flag and apply link.",
+  "mcpServers": {
+    "efinancialcareers-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/efinancialcareers-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
