@@ -1,6 +1,6 @@
 ---
 name: efinancialcareers-jobs-search
-description: Use when the user wants to find jobs on eFinancialCareers. Runs the eFinancialCareers Jobs Scraper & API - Banking & Quant Jobs Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row.
+description: "Use when the user wants to find jobs on eFinancialCareers. Runs the eFinancialCareers Jobs Scraper & API - Banking & Quant Jobs Apify actor through its MCP server: confirm the inputs, make one run, then fetch and show every row."
 ---
 
 # eFinancialCareers Jobs Scraper & API - Banking & Quant Jobs
