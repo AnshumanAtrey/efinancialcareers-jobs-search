@@ -1,0 +1,14 @@
+{
+  "name": "efinancialcareers-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "efinancialcareers-jobs-search",
+      "source": "./",
+      "description": "Search every eFinancialCareers job by title, city, sector and seniority: quant, risk, compliance and banking roles, with pay, agency flag and apply link."
+    }
+  ]
+}
